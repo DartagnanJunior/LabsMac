@@ -4,13 +4,17 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: rgb(255, 255, 255);
-  --foreground: rgb(13, 15, 38);
+  --background: #f7faff;
+  --foreground: #0b254b;
+  --navy: #061d42;
+  --sky: #83c6ff;
+  --line: #d7e2ef;
+  --copy: #465d79;
   --card: rgb(255, 255, 255);
   --card-foreground: rgb(13, 15, 38);
   --popover: rgb(255, 255, 255);
   --popover-foreground: rgb(13, 15, 38);
-  --primary: rgb(27, 73, 255);
+  --primary: #145ea9;
   --primary-foreground: rgb(255, 255, 255);
   --secondary: rgb(13, 15, 38);
   --secondary-foreground: rgb(255, 255, 255);
@@ -36,8 +40,8 @@
   --sidebar-accent-foreground: rgb(27, 73, 255);
   --sidebar-border: rgb(233, 236, 248);
   --sidebar-ring: rgb(27, 77, 255);
-  --font-sans: Open Sans, sans-serif;
-  --font-serif: Georgia, serif;
+  --font-sans: "Manrope Variable", Arial, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
   --font-mono: Menlo, monospace;
   --radius: 1.3rem;
   --shadow-x: 0px;
@@ -164,20 +168,14 @@
   --shadow-2xl: var(--shadow-2xl);
 }
 
-/* @layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
-} */
-
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-sans);
   }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid #3689e4; outline-offset: 4px; }
 }
